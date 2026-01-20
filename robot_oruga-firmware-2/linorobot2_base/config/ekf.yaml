@@ -1,0 +1,70 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 50.0
+    two_d_mode: true
+    publish_tf: true
+    
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_footprint
+    world_frame: odom
+
+    # =========================================================
+    # PARÁMETROS DE ESTABILIDAD (Tus nuevos parámetros)
+    # =========================================================
+    # imu0_relative: true -> CRÍTICO. Hace que el robot arranque en "0" 
+    # sea cual sea la orientación real de la IMU. Evita saltos al iniciar.
+    imu0_relative: true
+    
+    # imu0_differential: false -> Mejor false. Queremos corregir la 
+    # orientación absoluta, no solo la velocidad de cambio.
+    imu0_differential: false
+    
+    # Buffer para ordenar datos si llegan desincronizados
+    imu0_queue_size: 10
+    
+    # Quitar gravedad (útil si activáramos acelerómetros, no hace daño aquí)
+    imu0_remove_gravitational_acceleration: true
+
+
+    # =========================================================
+    # MODO 1: FUSIÓN CORRECTA (IMU + RUEDAS) -> ACTIVADO
+    # =========================================================
+    # 1. Ruedas (odom0): Solo nos fiamos de la velocidad lineal X (avanzar).
+    #    Ignoramos el giro (yaw) porque sabemos que las orugas derrapan.
+    odom0: odom/unfiltered
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  false, false, # X, Y, Z (Solo true en X)
+                   false, false, false, # Roll, Pitch, Yaw (Todo false)
+                   false, false, false]
+
+    # 2. IMU (imu0): Nos fiamos del giro absoluto (Yaw) y velocidad de giro (vYaw).
+    #    Esto corrige la mentira de las ruedas.
+    imu0: imu/data
+    imu0_config: [false, false, false,
+                  false, false, true,  # Roll, Pitch, YAW (TRUE)
+                  false, false, false,
+                  false, false, true,  # vRoll, vPitch, VYAW (TRUE)
+                  false, false, false]
+
+
+    # =========================================================
+    # MODO 2: MODO DERRAPE (SOLO RUEDAS) -> COMENTADO
+    # =========================================================
+    # Descomenta esto y comenta el bloque de arriba para enseñar el fallo.
+    
+    # odom0: odom/unfiltered
+    # odom0_config: [false, false, false,
+    #                false, false, false,
+    #                true,  false, false,
+    #                false, false, true,  # <-- ¡EL ERROR! Creemos al giro de ruedas
+    #                false, false, false]
+
+    # # En este modo, la IMU no corrige nada (o la comentas entera)
+    # imu0: imu/data
+    # imu0_config: [false, false, false,
+    #               false, false, false,
+    #               false, false, false,
+    #               false, false, false,
+    #               false, false, false]

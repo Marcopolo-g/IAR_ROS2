@@ -1,0 +1,45 @@
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:macro name="diff_drive_controller" params="wheel_separation wheel_radius wheel_torque">
+    
+    <ros2_control name="GazeboSystem" type="system">
+      <hardware>
+        <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+      </hardware>
+
+      <joint name="front_left_wheel_joint">
+        <command_interface name="effort"><param name="min">-${wheel_torque}</param><param name="max">${wheel_torque}</param></command_interface>
+        <state_interface name="position"/><state_interface name="velocity"/><state_interface name="effort"/>
+      </joint>
+
+      <joint name="front_right_wheel_joint">
+        <command_interface name="effort"><param name="min">-${wheel_torque}</param><param name="max">${wheel_torque}</param></command_interface>
+        <state_interface name="position"/><state_interface name="velocity"/><state_interface name="effort"/>
+      </joint>
+
+      <joint name="rear_left_wheel_joint">
+        <command_interface name="effort"><param name="min">-${wheel_torque}</param><param name="max">${wheel_torque}</param></command_interface>
+        <state_interface name="position"/><state_interface name="velocity"/><state_interface name="effort"/>
+      </joint>
+
+      <joint name="rear_right_wheel_joint">
+        <command_interface name="effort"><param name="min">-${wheel_torque}</param><param name="max">${wheel_torque}</param></command_interface>
+        <state_interface name="position"/><state_interface name="velocity"/><state_interface name="effort"/>
+      </joint>
+    </ros2_control>
+
+    <gazebo>
+      <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+        <parameters>$(find linorobot2_base)/config/controllers.yaml</parameters>
+      </plugin>
+      
+      <plugin name="p3d_base_controller" filename="libgazebo_ros_p3d.so">
+        <ros><remapping>odom:=ground_truth</remapping></ros>
+        <body_name>base_footprint</body_name>
+        <frame_name>map</frame_name>
+        <update_rate>30.0</update_rate>
+        <xyz_offset>0 0 0</xyz_offset><rpy_offset>0 0 0</rpy_offset><gaussian_noise>0.00</gaussian_noise>
+      </plugin>
+    </gazebo>
+
+  </xacro:macro>
+</robot>

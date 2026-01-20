@@ -1,0 +1,53 @@
+[0.033s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_bringup -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup
+[0.184s] -- The C compiler identification is GNU 11.4.0
+[0.311s] -- The CXX compiler identification is GNU 11.4.0
+[0.331s] -- Detecting C compiler ABI info
+[0.435s] -- Detecting C compiler ABI info - done
+[0.443s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.443s] -- Detecting C compile features
+[0.444s] -- Detecting C compile features - done
+[0.450s] -- Detecting CXX compiler ABI info
+[0.568s] -- Detecting CXX compiler ABI info - done
+[0.574s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.575s] -- Detecting CXX compile features
+[0.575s] -- Detecting CXX compile features - done
+[0.579s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.766s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.972s] -- Configuring done
+[0.975s] -- Generating done
+[0.977s] -- Build files have been written to: /home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup
+[0.986s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_bringup -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup
+[0.987s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup -- -j16 -l16
+[1.047s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup -- -j16 -l16
+[1.049s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup
+[1.058s] -- Install configuration: ""
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/lasers.launch.py
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/sensors.launch.py
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/depth.launch.py
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/joy_teleop.launch.py
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/custom_robot.launch.py
+[1.060s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/extra.launch.py
+[1.060s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/default_robot.launch.py
+[1.060s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/launch/bringup.launch.py
+[1.060s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/config
+[1.060s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/config/zed_common.yaml
+[1.061s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/config/box_laser_filter.yaml
+[1.061s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/config/fake_laser.yaml
+[1.061s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/config/joy.yaml
+[1.061s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/ament_index/resource_index/package_run_dependencies/linorobot2_bringup
+[1.061s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/ament_index/resource_index/parent_prefix_path/linorobot2_bringup
+[1.062s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/environment/ament_prefix_path.sh
+[1.062s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/environment/ament_prefix_path.dsv
+[1.062s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/environment/path.sh
+[1.063s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/environment/path.dsv
+[1.063s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/local_setup.bash
+[1.063s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/local_setup.sh
+[1.063s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/local_setup.zsh
+[1.063s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/local_setup.dsv
+[1.064s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/package.dsv
+[1.064s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/ament_index/resource_index/packages/linorobot2_bringup
+[1.064s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/cmake/linorobot2_bringupConfig.cmake
+[1.064s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/cmake/linorobot2_bringupConfig-version.cmake
+[1.065s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_bringup/share/linorobot2_bringup/package.xml
+[1.089s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_bringup

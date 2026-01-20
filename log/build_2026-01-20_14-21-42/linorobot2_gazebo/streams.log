@@ -1,0 +1,69 @@
+[0.029s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_gazebo -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo
+[0.173s] -- The C compiler identification is GNU 11.4.0
+[0.301s] -- The CXX compiler identification is GNU 11.4.0
+[0.321s] -- Detecting C compiler ABI info
+[0.424s] -- Detecting C compiler ABI info - done
+[0.433s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.433s] -- Detecting C compile features
+[0.434s] -- Detecting C compile features - done
+[0.440s] -- Detecting CXX compiler ABI info
+[0.559s] -- Detecting CXX compiler ABI info - done
+[0.567s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.568s] -- Detecting CXX compile features
+[0.568s] -- Detecting CXX compile features - done
+[0.572s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.760s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.892s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.523s] Traceback (most recent call last):
+[1.523s]   File "/home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_gazebo/scripts/map2gazebo.py", line 3, in <module>
+[1.524s]     import trimesh
+[1.524s] ModuleNotFoundError: No module named 'trimesh'
+[1.582s] [33mCMake Warning at CMakeLists.txt:18 (message):
+[1.583s]   Python script execution failed with error code: 1
+[1.583s] 
+[1.583s] [0m
+[1.583s] [33mCMake Warning at CMakeLists.txt:19 (message):
+[1.583s]   Script output:
+[1.583s] 
+[1.583s] [0m
+[1.635s] -- Configuring done
+[1.638s] -- Generating done
+[1.639s] -- Build files have been written to: /home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo
+[1.643s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_gazebo -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo
+[1.645s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo -- -j16 -l16
+[1.684s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo -- -j16 -l16
+[1.686s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo
+[1.694s] -- Install configuration: ""
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/launch
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/launch/start_simulation2.launch.py
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/launch/gazebo.launch.py
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/launch/start_simulation.launch.py
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/rviz
+[1.694s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/rviz/view_urdf.rviz
+[1.695s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/rviz/view_urdf_antiguo.rviz
+[1.695s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/worlds
+[1.695s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/worlds/gas_station.world
+[1.695s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/worlds/playground.world
+[1.695s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/worlds/warehouse.world
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/lib/linorobot2_gazebo/command_timeout.py
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/lib/linorobot2_gazebo/odom_publisher.py
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/lib/linorobot2_gazebo/pid_driver.py
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/lib/linorobot2_gazebo/pure_pursuit_aggressive.py
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/lib/linorobot2_gazebo/debug_plotter.py
+[1.696s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/environment/linorobot2_gazebo.sh
+[1.697s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/ament_index/resource_index/package_run_dependencies/linorobot2_gazebo
+[1.697s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/ament_index/resource_index/parent_prefix_path/linorobot2_gazebo
+[1.697s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/environment/ament_prefix_path.sh
+[1.697s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/environment/ament_prefix_path.dsv
+[1.697s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/environment/path.sh
+[1.698s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/environment/path.dsv
+[1.698s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/local_setup.bash
+[1.698s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/local_setup.sh
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/local_setup.zsh
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/local_setup.dsv
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/package.dsv
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/ament_index/resource_index/packages/linorobot2_gazebo
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/cmake/linorobot2_gazeboConfig.cmake
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/cmake/linorobot2_gazeboConfig-version.cmake
+[1.699s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_gazebo/share/linorobot2_gazebo/package.xml
+[1.702s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_gazebo

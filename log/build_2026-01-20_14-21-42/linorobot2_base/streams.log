@@ -1,0 +1,42 @@
+[0.035s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_base -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_base
+[0.188s] -- The C compiler identification is GNU 11.4.0
+[0.317s] -- The CXX compiler identification is GNU 11.4.0
+[0.337s] -- Detecting C compiler ABI info
+[0.441s] -- Detecting C compiler ABI info - done
+[0.449s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.449s] -- Detecting C compile features
+[0.450s] -- Detecting C compile features - done
+[0.456s] -- Detecting CXX compiler ABI info
+[0.575s] -- Detecting CXX compiler ABI info - done
+[0.580s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.580s] -- Detecting CXX compile features
+[0.581s] -- Detecting CXX compile features - done
+[0.585s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.776s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.978s] -- Configuring done
+[0.981s] -- Generating done
+[0.983s] -- Build files have been written to: /home/marco/Desktop/oruga_humble_ws/build/linorobot2_base
+[0.994s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_base -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_base
+[0.995s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_base -- -j16 -l16
+[1.056s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_base -- -j16 -l16
+[1.057s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_base
+[1.069s] -- Install configuration: ""
+[1.069s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/config
+[1.070s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/config/controllers.yaml
+[1.070s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/config/ekf.yaml
+[1.070s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/ament_index/resource_index/package_run_dependencies/linorobot2_base
+[1.071s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/ament_index/resource_index/parent_prefix_path/linorobot2_base
+[1.071s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/environment/ament_prefix_path.sh
+[1.071s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/environment/ament_prefix_path.dsv
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/environment/path.sh
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/environment/path.dsv
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/local_setup.bash
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/local_setup.sh
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/local_setup.zsh
+[1.072s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/local_setup.dsv
+[1.073s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/package.dsv
+[1.073s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/ament_index/resource_index/packages/linorobot2_base
+[1.073s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/cmake/linorobot2_baseConfig.cmake
+[1.073s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/cmake/linorobot2_baseConfig-version.cmake
+[1.073s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_base/share/linorobot2_base/package.xml
+[1.121s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_base' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_base

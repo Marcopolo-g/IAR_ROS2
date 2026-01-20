@@ -1,0 +1,76 @@
+[0.031s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_description -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_description
+[0.180s] -- The C compiler identification is GNU 11.4.0
+[0.306s] -- The CXX compiler identification is GNU 11.4.0
+[0.326s] -- Detecting C compiler ABI info
+[0.430s] -- Detecting C compiler ABI info - done
+[0.438s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.439s] -- Detecting C compile features
+[0.439s] -- Detecting C compile features - done
+[0.446s] -- Detecting CXX compiler ABI info
+[0.563s] -- Detecting CXX compiler ABI info - done
+[0.568s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.569s] -- Detecting CXX compile features
+[0.569s] -- Detecting CXX compile features - done
+[0.574s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.767s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.898s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[1.047s] -- Configuring done
+[1.052s] -- Generating done
+[1.053s] -- Build files have been written to: /home/marco/Desktop/oruga_humble_ws/build/linorobot2_description
+[1.096s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_description -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_description
+[1.097s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_description -- -j16 -l16
+[1.141s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_description -- -j16 -l16
+[1.144s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_description
+[1.152s] -- Install configuration: ""
+[1.152s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/launch
+[1.152s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/launch/description.launch.py
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/depth_sensor.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/camera.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/imu.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/rplidar.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/generic_laser.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/sensors/laser.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mecanum_properties.urdf.xacro
+[1.153s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/controllers
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/controllers/omni_drive.urdf.xacro
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/controllers/diff_drive.urdf.xacro
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/controllers/skid_steer.urdf.xacro
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/2wd_properties.urdf.xacro
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/4wd_properties.urdf.xacro
+[1.154s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mech
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mech/mecanum_wheel.urdf.xacro
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mech/caster_wheel.urdf.xacro
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mech/wheel.urdf.xacro
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/mech/base.urdf.xacro
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots
+[1.155s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots/vattenkar.urdf.xacro
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots/turtlebot.urdf.xacro
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots/mecanum.urdf.xacro
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots/4wd.urdf.xacro
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/urdf/robots/2wd.urdf.xacro
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/rviz
+[1.156s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/rviz/description.rviz
+[1.157s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes
+[1.157s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes/right_wheel.stl
+[1.158s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes/body.stl
+[1.163s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes/left_wheel.stl
+[1.164s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes/tire.dae
+[1.166s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/meshes/base.dae
+[1.173s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/ament_index/resource_index/package_run_dependencies/linorobot2_description
+[1.173s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/ament_index/resource_index/parent_prefix_path/linorobot2_description
+[1.173s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/environment/ament_prefix_path.sh
+[1.173s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/environment/ament_prefix_path.dsv
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/environment/path.sh
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/environment/path.dsv
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/local_setup.bash
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/local_setup.sh
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/local_setup.zsh
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/local_setup.dsv
+[1.174s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/package.dsv
+[1.175s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/ament_index/resource_index/packages/linorobot2_description
+[1.175s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/cmake/linorobot2_descriptionConfig.cmake
+[1.175s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/cmake/linorobot2_descriptionConfig-version.cmake
+[1.175s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_description/share/linorobot2_description/package.xml
+[1.178s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_description

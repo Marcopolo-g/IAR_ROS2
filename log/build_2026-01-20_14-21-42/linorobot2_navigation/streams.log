@@ -1,0 +1,55 @@
+[0.031s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_navigation -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation
+[0.167s] -- The C compiler identification is GNU 11.4.0
+[0.296s] -- The CXX compiler identification is GNU 11.4.0
+[0.315s] -- Detecting C compiler ABI info
+[0.419s] -- Detecting C compiler ABI info - done
+[0.430s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.430s] -- Detecting C compile features
+[0.430s] -- Detecting C compile features - done
+[0.434s] -- Detecting CXX compiler ABI info
+[0.553s] -- Detecting CXX compiler ABI info - done
+[0.559s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.559s] -- Detecting CXX compile features
+[0.559s] -- Detecting CXX compile features - done
+[0.563s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.751s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.957s] -- Configuring done
+[0.960s] -- Generating done
+[0.962s] -- Build files have been written to: /home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation
+[0.975s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2_navigation -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation
+[0.976s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation -- -j16 -l16
+[1.038s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation -- -j16 -l16
+[1.041s] Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation
+[1.051s] -- Install configuration: ""
+[1.051s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/launch
+[1.051s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/launch/navigation.launch.py
+[1.051s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/launch/slam.launch.py
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/rviz
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/rviz/linorobot2_navigation_minimal.rviz
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/rviz/linorobot2_navigation.rviz
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/rviz/linorobot2_slam.rviz
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/config
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/config/slam.yaml
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/config/navigation_sim.yaml
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/config/navigation.yaml
+[1.052s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/maps
+[1.053s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/maps/playground.pgm
+[1.053s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/maps/playground.yaml
+[1.053s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/maps/map.pgm
+[1.057s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/maps/map.yaml
+[1.057s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/ament_index/resource_index/package_run_dependencies/linorobot2_navigation
+[1.057s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/ament_index/resource_index/parent_prefix_path/linorobot2_navigation
+[1.057s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/environment/ament_prefix_path.sh
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/environment/ament_prefix_path.dsv
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/environment/path.sh
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/environment/path.dsv
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/local_setup.bash
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/local_setup.sh
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/local_setup.zsh
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/local_setup.dsv
+[1.058s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/package.dsv
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/ament_index/resource_index/packages/linorobot2_navigation
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/cmake/linorobot2_navigationConfig.cmake
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/cmake/linorobot2_navigationConfig-version.cmake
+[1.059s] -- Installing: /home/marco/Desktop/oruga_humble_ws/install/linorobot2_navigation/share/linorobot2_navigation/package.xml
+[1.086s] Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2_navigation

@@ -1,0 +1,6 @@
+Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2 -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2
+Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/marco/Desktop/oruga_humble_ws/robot_oruga-firmware-2/linorobot2 -DCMAKE_INSTALL_PREFIX=/home/marco/Desktop/oruga_humble_ws/install/linorobot2
+Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2 -- -j16 -l16
+Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/marco/Desktop/oruga_humble_ws/build/linorobot2 -- -j16 -l16
+Invoking command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2
+Invoked command in '/home/marco/Desktop/oruga_humble_ws/build/linorobot2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/marco/Desktop/oruga_humble_ws/build/linorobot2
